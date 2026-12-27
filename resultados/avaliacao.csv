@@ -1,0 +1,19 @@
+serie,modelo,mae,wape_pct,escolhido
+Total de pedidos,Regressão com defasagens,218.7,14.2,True
+Total de pedidos,Ingênuo (última semana),231.2,15.0,False
+Total de pedidos,Média móvel de 4 semanas,302.2,19.6,False
+"Cama, mesa e banho",Regressão com defasagens,28.4,20.2,True
+"Cama, mesa e banho",Ingênuo (última semana),29.1,20.7,False
+"Cama, mesa e banho",Média móvel de 4 semanas,30.5,21.7,False
+Beleza e saúde,Ingênuo (última semana),38.9,22.0,True
+Beleza e saúde,Regressão com defasagens,40.8,23.0,False
+Beleza e saúde,Média móvel de 4 semanas,46.1,26.0,False
+Esporte e lazer,Regressão com defasagens,18.9,18.9,True
+Esporte e lazer,Ingênuo (última semana),20.2,20.2,False
+Esporte e lazer,Média móvel de 4 semanas,23.0,22.9,False
+Móveis e decoração,Ingênuo (última semana),18.3,20.6,True
+Móveis e decoração,Regressão com defasagens,20.3,22.8,False
+Móveis e decoração,Média móvel de 4 semanas,23.0,25.8,False
+Informática e acessórios,Regressão com defasagens,19.7,21.2,True
+Informática e acessórios,Ingênuo (última semana),19.9,21.4,False
+Informática e acessórios,Média móvel de 4 semanas,19.9,21.4,False

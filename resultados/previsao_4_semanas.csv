@@ -1,0 +1,25 @@
+serie,semana,modelo,previsao,minimo,maximo
+Total de pedidos,2018-08-20,Regressão com defasagens,1757,1581,2163
+Total de pedidos,2018-08-27,Regressão com defasagens,1677,1428,2251
+Total de pedidos,2018-09-03,Regressão com defasagens,1609,1304,2313
+Total de pedidos,2018-09-10,Regressão com defasagens,1552,1200,2364
+"Cama, mesa e banho",2018-08-20,Regressão com defasagens,161,129,208
+"Cama, mesa e banho",2018-08-27,Regressão com defasagens,151,105,216
+"Cama, mesa e banho",2018-09-03,Regressão com defasagens,142,86,223
+"Cama, mesa e banho",2018-09-10,Regressão com defasagens,136,71,229
+Beleza e saúde,2018-08-20,Ingênuo (última semana),217,154,291
+Beleza e saúde,2018-08-27,Ingênuo (última semana),217,127,322
+Beleza e saúde,2018-09-03,Ingênuo (última semana),217,107,345
+Beleza e saúde,2018-09-10,Ingênuo (última semana),217,90,365
+Esporte e lazer,2018-08-20,Regressão com defasagens,128,102,154
+Esporte e lazer,2018-08-27,Regressão com defasagens,123,86,160
+Esporte e lazer,2018-09-03,Regressão com defasagens,119,74,164
+Esporte e lazer,2018-09-10,Regressão com defasagens,116,64,168
+Móveis e decoração,2018-08-20,Ingênuo (última semana),103,77,125
+Móveis e decoração,2018-08-27,Ingênuo (última semana),103,66,134
+Móveis e decoração,2018-09-03,Ingênuo (última semana),103,58,141
+Móveis e decoração,2018-09-10,Ingênuo (última semana),103,51,147
+Informática e acessórios,2018-08-20,Regressão com defasagens,112,91,145
+Informática e acessórios,2018-08-27,Regressão com defasagens,109,78,155
+Informática e acessórios,2018-09-03,Regressão com defasagens,105,68,162
+Informática e acessórios,2018-09-10,Regressão com defasagens,103,59,168
